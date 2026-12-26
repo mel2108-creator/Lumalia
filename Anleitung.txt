@@ -1,0 +1,18 @@
+RAMALIYA  |  In Visual Studio Code bearbeiten
+
+Entpacke das ZIP vollständig. Öffne in VS Code über Datei → Ordner öffnen den Ordner Lumalia. Öffne index.html und starte Live Server. Die Seite läuft auch per Doppelklick ohne Internet. Die separate Vorschau dient nur zum Anschauen.
+
+Was finde ich wo?
+• index.html enthält die Startseite. Suche mit Strg+F nach Band 2, Karte oder Figuren.
+• css/style.css enthält Layout, Rahmen, Schaltflächen und die Regeln für kleinere Bildschirme.
+• css/fonts.css enthält Cormorant Garamond aus dem Ordner fonts und den Goldglanz.
+• In images/hintergruende liegen einzelne Grafiken für die Abschnitte. Sie wurden aus der Vorlage herausgelöst oder bei verdeckten Motiven rekonstruiert.
+• Die beiden Ramaliya-Schriftzüge sind aus der Vorlage entnommen. Wenn du West End als echten Text verwenden möchtest, setze den @import-Code deines Adobe-Webprojekts ganz oben in fonts.css ein und überprüfe den Namen bei --titel. Ersetze in der Startseite das h1 samt Bild durch <h1 class="logo">Ramaliya</h1>. Blende in style.css .untertitel mit display:block ein. Die Adobe-Schrift ist nicht mitgeliefert.
+• Bei Fotos mit gleichem Dateinamen und gleicher Endung genügt es, das Bild zu ersetzen. Die Rahmen bleiben erhalten. Die Bilder der Vorschaukarten werden zugeschnitten. Auf den Unterseiten ist das ganze Bild zu sehen.
+• Lichtperle nachreichen: Bild als images/orte/lichtperle.webp ablegen. In VS Code mit Strg+Umschalt+H in index.html und orte/lichtperle.html lichtperle.svg durch lichtperle.webp ersetzen. Den Text Bild folgt in der SVG brauchst du dann nicht mehr.
+• Für die Geschichte eines Ortes öffne z. B. orte/saryndur.html. Entferne die Kommentarzeile mit Geschichte und das abschließende --> des Blocks. Passe Text und Bildpfad an. Falls noch kein weiteres Bild vorliegt, lasse das div mit class="galerie" weg. Dasselbe gilt für die beiden Charakterprofile.
+• orte/lumalia.html zeigt die ganze Weltkarte und verlinkt alle Orte darunter. Die Karte selbst öffnet das Originalbild ohne interaktive Ortsmarken.
+• Band 2 ist in CSS gezeichnet. Ersetze in index.html den gesamten Block mit class="entwurf" durch das vorbereitete img direkt darüber und aktiviere die auskommentierten Texte, wenn du so weit bist.
+• Die Navigation steht in jeder HTML-Datei. Hauptseiten verlinken direkt, Unterseiten in den Ordnern verwenden ../ für den Weg nach oben.
+
+Vor der Veröffentlichung die Texte und Platzhalter prüfen, Impressum, Datenschutz und gewünschte Kontaktlinks ergänzen. Das Projekt ist lokal und wurde nicht veröffentlicht.

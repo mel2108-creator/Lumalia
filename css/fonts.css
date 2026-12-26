@@ -1,0 +1,40 @@
+/* Lokale Schriften für die Offline-Ansicht */
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("../fonts/CormorantGaramond_400Regular.ttf") format("truetype");
+    font-display: swap;
+}
+@font-face {
+    font-family: "Cormorant Garamond";
+    src: url("../fonts/CormorantGaramond_400Regular_Italic.ttf") format("truetype");
+    font-style: italic;
+    font-display: swap;
+}
+:root {
+    /* Bei Bedarf durch den CSS-Namen aus deinem Adobe-Webprojekt ersetzen */
+    --titel: "west-end", "West End", "Cormorant Garamond", serif;
+    --text: "Cormorant Garamond", Georgia, serif;
+}
+body {font: 400 clamp(18px, 1.45vw, 22px)/1.32 var(--text)}
+h1, h2, h3, p {margin: 0}
+h1, h2, h3 {font-weight: 400}
+h2, h3, .gold, .logo, .aktion, figcaption, .ort span, .kicker {
+    text-transform: uppercase;
+    letter-spacing: .13em;
+}
+h2, h3, .gold, .logo, .west-end h1 {
+    color: #ffdda0;
+    background: linear-gradient(173deg,#a56332 4%,#ffe4a0 29%,#fffbea 42%,#daa05c 55%,#fff2b5 70%,#bd7640 88%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 1px 1px #110513) drop-shadow(0 0 5px #ffae5366);
+}
+h2 {font-size: clamp(24px, 2.55vw, 40px)}
+h3 {font-size: 1.25em}
+.kicker {font-size: .79em; letter-spacing: .32em}
+.logo, h1 {font-family: var(--titel); line-height: 1.2}
+.west-end h1 {font-size: clamp(42px, 6vw, 95px); letter-spacing: .04em}
+@media (forced-colors: active) {
+    h2, h3, .gold, .logo, .west-end h1 {-webkit-text-fill-color: currentColor}
+}

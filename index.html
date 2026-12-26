@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ramaliya</title>
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="start">
+<header>
+    <a class="marke" href="index.html"><img src="images/logo.webp" alt="Ramaliya"></a>
+    <input type="checkbox" id="menue" aria-label="Menü öffnen und schließen">
+    <label for="menue">☰ Menü</label>
+    <nav aria-label="Hauptnavigation">
+        <a href="index.html">Start</a>
+        <a href="index.html#buecher">Bücher</a>
+        <details>
+            <summary>Charakter</summary>
+            <div class="dropdown">
+                <a href="index.html#charaktere">Amaliya &amp; Raed</a>
+                <a href="dorf-bewohner.html">Dorf-Bewohner</a>
+                <a href="ilgari.html">Ilgarî</a>
+                <a href="vharxara.html">Vharxara</a>
+                <a href="zhyrial.html">Zhyrial</a>
+            </div>
+        </details>
+        <a href="runen.html">Runen &amp; Magie</a>
+        <a href="tierwelt.html">Tierwelt</a>
+        <a href="kultur.html">Kultur</a>
+        <a href="lumalir.html">Lumalîr</a>
+        <a href="multimedia.html">Multimedia</a>
+    </nav>
+</header>
+<main>
+
+<!-- Begrüßung -->
+<section class="hero">
+    <img class="rune" src="images/rune.webp" alt="Rune der ewigen Seelenharmonie">
+    <div>
+        <p class="kicker">Willkommen in<br><span class="gold">Lumalia</span></p>
+        <h1><img src="images/titel.webp" alt="Ramaliya"></h1>
+        <p class="untertitel">Seelenharmonie</p>
+        <p><em>Eine Geschichte über Verbundenheit,<br>Schicksal und die Harmonie zweier Seelen.</em></p>
+        <a class="aktion" href="#lumalia">Entdecke die Welt</a>
+    </div>
+</section>
+
+<!-- Band 1 -->
+<section class="band" id="buecher">
+    <img class="buch" src="images/buecher/seelenharmonie.png" alt="Ramaliya – Seelenharmonie von Melanie Kloster">
+    <div class="text">
+        <p class="kicker">Der erste Band</p>
+        <h2>Seelenharmonie</h2>
+        <p>Als Amaliya die Grenzen ihrer gewohnten Welt überschreitet, beginnt eine Reise, die weit mehr berührt als nur ihr Schicksal. In Lumalia, einer Welt voller Magie, uralter Kräfte und verborgener Wahrheiten, begegnet sie Raed – und einer Verbindung, die alles verändert.</p>
+        <a class="aktion" href="seelenharmonie.html">Mehr zum Buch ›</a>
+    </div>
+</section>
+
+<!-- Band 2: Den Platzhalter mit der Klasse entwurf später durch das Bild ersetzen. -->
+<section class="band zweiter" id="sternenbund">
+    <div class="text">
+        <p class="kicker">Der zweite Band</p>
+        <h2>Sternenbund</h2>
+        <p>Die Geschichte von Ramaliya geht weiter.</p>
+        <!-- <p>Hier folgt der Klappentext.</p>
+        <p>Erscheinungstermin ergänzen</p>
+        <a class="aktion" href="sternenbund.html">Mehr zum Buch ›</a> -->
+    </div>
+    <!-- <img class="buch" src="images/buecher/sternenbund.png" alt="Sternenbund"> -->
+    <div class="entwurf">
+        <span class="logo">Ramaliya</span>
+        <strong class="gold">Band 2<br>in Arbeit</strong>
+        <span>Melanie Kloster</span>
+    </div>
+</section>
+
+<!-- Karte und Orte -->
+<section class="welt" id="lumalia">
+    <h2>Die Welt von Lumalia</h2>
+    <p>Eine Welt voller Magie, einzigartiger Orte und uralter Geheimnisse.</p>
+    <a class="karte" href="orte/lumalia.html">
+        <img src="images/orte/lumalia.webp" alt="Karte von Lumalia">
+        <span class="aktion">Weltkarte öffnen</span>
+    </a>
+    <div class="galerie">
+        <a class="ort" href="orte/mayhilia-tal.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/mayhilia-tal.png" alt=""></div>
+            <span>Mayhilia-Tal</span>
+        </a>
+        <a class="ort" href="orte/oliummeer.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/oliummeer.webp" alt=""></div>
+            <span>Oliummeer</span>
+        </a>
+        <a class="ort" href="orte/luthariel-wald.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/luthariel-wald.webp" alt=""></div>
+            <span>Luthariel-Wald</span>
+        </a>
+        <a class="ort" href="orte/mayhilia-dorf.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/mayhilia-dorf.webp" alt=""></div>
+            <span>Mayhilia Dorf</span>
+        </a>
+        <a class="ort" href="orte/saryndur.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/saryndur.webp" alt=""></div>
+            <span>Saryndur</span>
+        </a>
+        <a class="ort" href="orte/lichtsplitter-kette.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/lichtsplitter-kette.webp" alt=""></div>
+            <span>Lichtsplitter-Kette</span>
+        </a>
+        <a class="ort" href="orte/thyriel.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/thyriel.webp" alt=""></div>
+            <span>Thy’riel</span>
+        </a>
+        <a class="ort" href="orte/thaleon.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/thaleon.webp" alt=""></div>
+            <span>Tha’Leon</span>
+        </a>
+        <a class="ort" href="orte/jaqurisas.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/jaqurisas.jpg" alt=""></div>
+            <span>Jaqurisas</span>
+        </a>
+        <a class="ort" href="orte/nyxor.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/nyxor.webp" alt=""></div>
+            <span>Nyx’Or</span>
+        </a>
+        <a class="ort" href="orte/lichtperle.html">
+            <div class="rahmen"><img loading="lazy" src="images/orte/lichtperle.svg" alt=""></div>
+            <span>Lichtperle</span>
+        </a>
+    </div>
+</section>
+
+<section class="figuren" id="charaktere">
+    <div class="paar">
+        <h2>Die Charaktere</h2>
+        <a class="person" href="charaktere/amaliya.html">
+            <div class="rahmen"><img loading="lazy" src="images/charaktere/amaliya.webp" alt=""></div>
+            <span>Amaliya</span>
+        </a>
+        <a class="person" href="charaktere/raed.html">
+            <div class="rahmen"><img loading="lazy" src="images/charaktere/raed.png" alt=""></div>
+            <span>Raed</span>
+        </a>
+    </div>
+    <div class="magie">
+        <h2>Runen &amp; Magie</h2>
+        <p>Entdecke die Kraft der Runen, die Sprache Lumalîr und die Magie, die Lumalia durchströmt.</p>
+        <a class="aktion" href="runen.html">Mehr entdecken</a>
+    </div>
+</section>
+</main>
+<footer>
+    <span>© Melanie Kloster</span>
+    <a class="marke" href="index.html"><img src="images/logo.webp" alt="Ramaliya"></a>
+    <a href="#start">Nach oben ↑</a>
+</footer>
+</body>
+</html>

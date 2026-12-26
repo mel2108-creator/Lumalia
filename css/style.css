@@ -1,0 +1,184 @@
+/* Grundfarben und goldene Abschnittstrenner */
+* {box-sizing:border-box}
+:root {
+    color-scheme:dark;
+    --gold:#e4b974;
+    --nacht:#120d18;
+    --schnitt:polygon(10px 0,calc(100% - 10px) 0,100% 10px,100% calc(100% - 10px),calc(100% - 10px) 100%,10px 100%,0 calc(100% - 10px),0 10px);
+    --metall:linear-gradient(115deg,#ab7338,#ffe4a8 20%,#986135 39%,#ffebb0 68%,#945934 90%,#ffde98);
+}
+html {background:#08060d}
+body {margin:auto; max-width:1650px; background:var(--nacht); color:#fff2e4}
+img {display:block; max-width:100%}
+a,summary,label {color:inherit; text-decoration:none; cursor:pointer}
+a:hover,summary:hover {color:#ffd992; text-shadow:0 0 9px #ffa957}
+:focus-visible {outline:2px solid #fff3bd; outline-offset:3px}
+section,footer {position:relative}
+section::before,footer::before {
+    content:""; position:absolute; inset:0 0 auto; height:1px;
+    background:linear-gradient(90deg,transparent,#ae7036 8%,#ffdd9e 46%,white,#ffdd9e 54%,#ae7036 92%,transparent);
+    box-shadow:0 0 7px #ec924666;
+}
+section::after,footer::after {
+    content:"◇✧◇"; position:absolute; top:0; left:50%; transform:translate(-50%,-50%);
+    letter-spacing:-.24em; padding-right:.24em; color:#ffe3a2; text-shadow:0 0 5px #f8a141;
+    background:radial-gradient(ellipse,#301927 33%,transparent 70%); z-index:2;
+}
+/* Hauptmenü */
+header,nav,footer {display:flex; align-items:center; justify-content:space-between}
+header,footer {padding:.6% 6%; background:var(--nacht) url(../images/hintergruende/kopf.webp) center/cover; font-size:clamp(16px,1.35vw,22px)}
+header {position:relative; z-index:5}
+.marke {width:clamp(126px,14vw,220px)}
+.marke img,.hero h1 img {mask-image:radial-gradient(ellipse 71% 71%,black 79%,transparent)}
+nav {width:79%}
+nav > a:first-child {text-decoration:underline; text-underline-offset:.6em; text-decoration-color:var(--gold)}
+details {position:relative}
+summary {list-style:none}
+summary::after {content:" ⌄"; color:var(--gold)}
+.dropdown {
+    position:absolute; top:145%; left:-1em; width:11em; padding:.5em 1em;
+    border:1px solid #b28453; background:#140c19fa; box-shadow:0 8px 26px #090411;
+}
+.dropdown a {display:block; padding:.45em 0}
+#menue,label,.untertitel {display:none}
+
+/* Titelbereich */
+.hero,.band,.figuren {display:flex; align-items:center; background-position:center; background-size:cover}
+.hero {background-image:url(../images/hintergruende/hero.webp); padding:1.6% 0; text-align:center}
+.rune {width:34%; margin-left:12%; filter:drop-shadow(0 0 15px #fd993588)}
+.hero > div {width:39%; margin-left:1%}
+.hero h1 img {width:95%; margin:auto; mix-blend-mode:screen}
+.hero .kicker span {font-size:1.35em; letter-spacing:.45em}
+.hero em {text-shadow:0 1px 5px black}
+.aktion,.ort span {
+    display:inline-block; position:relative; isolation:isolate; clip-path:var(--schnitt);
+    background:var(--metall); padding:.62em 1.8em; margin:1.3em .2em 0;
+    font-size:.79em; color:#ffe0a2; text-shadow:0 0 8px #fda24d88;
+}
+.aktion::before,.ort span::before {
+    content:""; position:absolute; inset:1px; background:linear-gradient(#2c1928,#110b16);
+    z-index:-1; clip-path:var(--schnitt); box-shadow:inset 0 0 7px #d7965144;
+}
+.aktion::after {content:""; position:absolute; inset:4px 9px; border-block:1px solid #db9f542e}
+.aktion:hover::before,.aktion:focus-visible::before,.ort:hover span::before {background:#503047}
+
+/* Bücher */
+.band {padding:2.5% 0; background-image:url(../images/hintergruende/band1.webp)}
+.buch,.entwurf {width:23%; margin:0 5% 0 13%; filter:drop-shadow(0 10px 14px #0c0611)}
+.text {width:37%}
+.text h2,.magie h2 {margin:.3em 0 .55em}
+.text .kicker {text-align:center; width:83%}
+.zweiter {background-image:url(../images/hintergruende/band2.webp); justify-content:flex-end}
+.zweiter .text {text-align:right}
+.zweiter .kicker {margin-left:auto}
+/* Band 2 als austauschbarer CSS-Buchkörper */
+.entwurf,.zweiter .buch {margin:0 14% 0 7%}
+.entwurf {
+    width:21%; aspect-ratio:.705; display:flex; flex-direction:column; justify-content:space-between;
+    text-align:center; padding:3% 1%; transform:perspective(1200px) rotateY(-12deg);
+    background:linear-gradient(90deg,#07040b,#553951 3%,#160c1d 6%,transparent 10%),radial-gradient(ellipse,#552859,#221027 55%,#09060e);
+    box-shadow:7px -2px 0 #e2d5ba,10px -3px 0 #1b1123,inset 0 0 0 1px #885b43;
+    outline:1px solid #b68352; outline-offset:-10px; font-size:clamp(13px,1.3vw,21px);
+}
+.entwurf strong {font-weight:400; font-size:1.6em}
+.entwurf strong::before,.entwurf strong::after {content:"✧"; display:block; font-size:1.4em}
+.entwurf span:last-child {letter-spacing:.13em; font-variant:small-caps}
+
+/* Weltkarte und einzeln verlinkte Bilder */
+.welt,.detail {text-align:center; padding:3% 5% 5%; background:radial-gradient(ellipse,#311a32a1,#100b15db),url(../images/hintergruende/welt.webp) center/cover}
+.welt h2,.paar h2 {margin-bottom:.35em}
+.welt h2::before,.welt h2::after {content:"──◇──"; color:var(--gold); font-size:.57em; margin:0 1em; vertical-align:middle}
+.karte {display:block; width:76%; margin:2em auto; position:relative}
+.karte img {width:100%; aspect-ratio:3.5; object-fit:cover; object-position:50% 32%; border:1px solid var(--gold)}
+.karte .aktion {position:absolute; left:50%; bottom:0; transform:translate(-50%,30%); white-space:nowrap}
+.galerie,.paar {display:flex; flex-wrap:wrap; justify-content:center; gap:1.6em 2%}
+.ort {width:32%; text-align:center}
+.rahmen {padding:2px; background:var(--metall); clip-path:var(--schnitt); position:relative}
+.rahmen img {width:100%; aspect-ratio:2; object-fit:cover; clip-path:inherit; transition:filter .25s}
+.rahmen::after {content:""; position:absolute; inset:5px; border:1px solid #ffdc945c; border-radius:inherit}
+.ort span {margin-top:-.7em; padding:.32em 1.45em; font-size:clamp(13px,1.1vw,18px)}
+a:hover .rahmen img {filter:brightness(1.16)}
+/* Figuren */
+.figuren {background-image:url(../images/hintergruende/figuren.webp); padding:3% 5% 11%}
+.paar {width:61%; gap:.6em 10%; text-align:center}
+.paar h2 {width:100%}
+.person {width:40%; position:relative}
+.person .rahmen {clip-path:none; border-radius:50% 50% 2px 2px / 47% 47% 2px 2px; box-shadow:0 0 12px #ec9c5444}
+.person img {aspect-ratio:.93; border-radius:inherit}
+.person::before,.person::after {content:"◇✧◇"; position:absolute; left:50%; transform:translate(-50%,-50%); color:#ffe2a6; text-shadow:0 0 4px #69311e; z-index:1; letter-spacing:-.15em}
+.person::after {bottom:1.2em; transform:translate(-50%,50%)}
+.person span {text-transform:uppercase; letter-spacing:.24em; text-shadow:0 2px 4px black}
+.magie {width:34%; padding:3% 1% 3% 5%; border-left:1px solid #bb8b55; text-shadow:0 2px 4px #090411}
+.figuren h2 {font-size:clamp(22px,2.1vw,35px)}
+footer {padding:1.5% 7%; background-image:linear-gradient(#0e0912de,#0e0912fa),url(../images/hintergruende/footer.webp)}
+footer > :not(.marke) {width:30%}
+footer a:last-child {text-align:right}
+
+/* Unterseiten */
+.detail {min-height:80vh; padding:6% 5%; overflow-wrap:anywhere}
+.detail h1 {margin:.5em auto; font-size:clamp(26px,4vw,60px)}
+.gross,.mini {margin:1.5em auto; max-height:72vh}
+.gross {border:1px solid var(--gold)}
+.mini {width:min(330px,70%)}
+.detail p {max-width:38em; margin:1em auto}
+.liste {display:flex; flex-wrap:wrap; justify-content:center; gap:1em; max-width:44em; margin:auto}
+.liste a {border-bottom:1px solid #bd874a}
+/* Tablet und Smartphone */
+@media(max-width:1050px){
+    header {flex-wrap:wrap; padding:10px 5%}
+    #menue {display:block; position:absolute; right:4%; width:90px; height:44px; opacity:0}
+    label {display:block; padding:.6em; color:#ffdfaa}
+    #menue:focus-visible + label {outline:1px solid gold}
+    nav {display:none; width:100%; padding:1em 0}
+    #menue:checked ~ nav {display:grid}
+    nav > * {padding:.6em; border-bottom:1px solid #553645}
+    .dropdown {position:static; width:100%; margin-top:1em}
+    .ort {width:48%}
+    .hero > div {width:48%}
+    .rune {margin-left:7%; width:40%}
+    .text {width:48%}
+    .band {padding:4% 0}
+    .entwurf {width:25%}
+    .magie {width:39%}
+}
+@media(max-width:760px){
+    .hero,.band,.figuren {flex-direction:column; text-align:center; padding:2em 5%; gap:1.3em}
+    .hero {background:linear-gradient(transparent 25%,#110b16 60%),url(../images/hintergruende/hero.webp) 70% top / auto 58% no-repeat}
+    .rune {width:75%; margin:0}
+    .hero > div,.text,.zweiter .text,.paar,.magie,.text .kicker {width:100%; margin:0; text-align:center}
+    .buch,.entwurf,.zweiter .buch {width:56%; margin:0; order:-1}
+    .entwurf {padding:8% 2%; font-size:clamp(14px,3.8vw,22px)}
+    .text {background:radial-gradient(ellipse,#120d18db,transparent); text-shadow:0 1px 5px #000}
+    .welt,.detail {padding:2em 5%}
+    .welt h2::before,.welt h2::after {display:none}
+    .karte {width:100%}
+    .karte img {aspect-ratio:auto}
+    .figuren {padding-bottom:26%; background-position:bottom; background-size:auto 78%; background-repeat:no-repeat}
+    .magie {border:0; padding:1em 0; background:#110917a1}
+    .person {width:44%}
+    footer {flex-direction:column; padding:1em; gap:.6em}
+    footer > :not(.marke),footer a:last-child {width:auto; text-align:center}
+    footer .marke {order:-1}
+    .aktion {letter-spacing:.08em}
+}
+@media(max-width:560px){
+    .ort {width:100%}
+    .detail h1 {letter-spacing:.06em}
+    .person span {letter-spacing:.12em}
+}
+
+/* Schriftzug in den Himmel einblenden und Namen vom Horizont abheben */
+.hero h1 img {
+    filter:contrast(1.55) brightness(1.03);
+    mask-image:linear-gradient(transparent,black 7%,black 92%,transparent),linear-gradient(90deg,transparent,black 6%,black 94%,transparent);
+    mask-composite:intersect;
+    margin:.25em auto;
+}
+.person span {
+    display:block; padding:.23em 0; background:radial-gradient(ellipse,#120b18 15%,#160b1cce 44%,transparent 73%);
+}
+.person::after {bottom:1.75em}
+.rahmen img {object-position:center 40%}
+@media(min-width:761px){
+    .hero {background-size:100% 100%}
+}
